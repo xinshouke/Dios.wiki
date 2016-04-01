@@ -1,0 +1,1 @@
+Welcome to the Dios wiki!  Comments freely! Design issue, code comments,what you like to do...anything any way!
